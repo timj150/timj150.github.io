@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费91版_免费91版下载安装_免费91版功能特色</title>
+<meta name="description" content="免费91版是一款轻量高效的智能效率工具，提供极速安装、多端同步、本地加密备份与离线可用模式，永久免费使用，支持多平台。">
+<meta name="keywords" content="免费91版,免费91版下载安装,免费91版功能特色,效率工具,免费软件">
+<meta name="theme-color" content="#1d5fd8">
+<meta property="og:title" content="免费91版：一站式智能效率工具平台">
+<meta property="og:description" content="免费91版永久免费，38MB 轻量客户端，支持多端同步、本地加密与离线任务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1d5fd8;
+  --brand-dark:#0f3f9c;
+  --brand-soft:#e8f0ff;
+  --teal:#0ea5a4;
+  --teal-soft:#e2f7f6;
+  --ink:#101828;
+  --muted:#57617a;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --line:#e1e8f5;
+  --radius:16px;
+  --shadow:0 12px 30px rgba(16,24,40,.08);
+  --shadow-lg:0 20px 50px rgba(16,24,40,.14);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6rem;font-weight:800;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,1.1rem + 2.4vw,2.9rem)}
+h2{font-size:clamp(1.4rem,1rem + 1.5vw,2.1rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.28rem)}
+p{margin:0 0 1rem}
+section{scroll-margin-top:82px}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:clamp(1rem,3vw,2rem)}
+.section-pad{padding-block:clamp(3rem,6vw,5.5rem)}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:700;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+  background:var(--card);color:var(--ink);font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(29,95,216,.45);outline-offset:2px}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#3b82f6);color:#fff;box-shadow:0 10px 24px rgba(29,95,216,.32)}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(29,95,216,.42)}
+.btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.btn-line{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-line:hover{border-color:var(--brand);background:var(--brand-soft)}
+.btn-sm{padding:.5rem .95rem;font-size:.85rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.1rem;color:var(--ink);letter-spacing:.4px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  display:grid;place-items:center;width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--teal));color:#fff;font-size:.92rem;font-weight:800;
+}
+.main-nav{display:flex;align-items:center;gap:.6rem}
+.main-nav ul{display:flex;gap:.15rem}
+.main-nav ul a{
+  display:inline-block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--muted);font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav ul a:hover,.main-nav ul a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:1.15rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(29,95,216,.45)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1100px 500px at 85% -10%,rgba(14,165,164,.55),transparent 60%),
+             linear-gradient(135deg,#092a63 0%,#1d5fd8 58%,#0b6f9c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 15% 80%,rgba(255,255,255,.12),transparent 45%);
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+  padding-block:clamp(2.5rem,6vw,5rem);
+}
+.eyebrow{
+  display:inline-block;margin:0 0 1rem;padding:.32rem .9rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  font-size:.82rem;font-weight:700;letter-spacing:.6px;
+}
+.hero h1{color:#fff;margin-bottom:1rem}
+.hero .lead{color:rgba(255,255,255,.88);font-size:clamp(.98rem,.9rem + .3vw,1.08rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.8rem}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;border-top:1px solid rgba(255,255,255,.22);padding-top:1.2rem}
+.hero-stats b{display:block;font-size:clamp(1.05rem,1rem + .6vw,1.45rem);font-weight:800;color:#fff}
+.hero-stats span{font-size:.78rem;color:rgba(255,255,255,.72)}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(3,18,48,.45);border:1px solid rgba(255,255,255,.25)}
+.hero-media img{width:100%;aspect-ratio:9/6.2;object-fit:cover}
+
+/* ---------- section head ---------- */
+.section-head{max-width:760px;margin-bottom:clamp(1.8rem,3vw,2.6rem)}
+.section-head .kicker{
+  display:inline-block;margin-bottom:.6rem;padding:.2rem .7rem;border-radius:8px;
+  background:var(--teal-soft);color:#0b6b6a;font-size:.78rem;font-weight:800;letter-spacing:.8px;
+}
+.section-head p{color:var(--muted);margin:0}
+
+/* ---------- feature grid ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9dafc}
+.card .ico{
+  display:grid;place-items:center;width:48px;height:48px;border-radius:14px;margin-bottom:.9rem;
+  background:var(--brand-soft);font-size:1.35rem;
+}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--muted);font-size:.94rem;margin:0}
+.card:nth-child(2) .ico{background:var(--teal-soft)}
+.card:nth-child(4) .ico{background:#fff1e0}
+.card:nth-child(5) .ico{background:#efe9ff}
+
+/* ---------- editions ---------- */
+.editions{background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border-block:1px solid var(--line)}
+.edition-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.edition{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:18px;padding:1.6rem 1.5rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.edition:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.edition.featured{border:2px solid var(--brand);position:relative;background:linear-gradient(180deg,#f3f8ff,#fff)}
+.edition.featured::before{
+  content:"推荐使用";position:absolute;top:-13px;left:1.5rem;
+  background:var(--brand);color:#fff;font-size:.75rem;font-weight:800;
+  padding:.2rem .75rem;border-radius:999px;letter-spacing:.6px;
+}
+.edition h3{display:flex;align-items:baseline;gap:.5rem;color:var(--ink)}
+.edition .price{font-size:1.6rem;font-weight:800;color:var(--brand);margin:.2rem 0 .1rem}
+.edition .price small{font-size:.8rem;font-weight:600;color:var(--muted)}
+.edition ul{margin:1rem 0 1.3rem;display:grid;gap:.5rem}
+.edition li{position:relative;padding-left:1.5rem;font-size:.93rem;color:var(--muted)}
+.edition li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--teal);font-weight:800;font-size:.9rem;
+}
+.edition .actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:.6rem}
+
+/* ---------- news ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;box-shadow:var(--shadow);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--muted);font-size:.85rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(29,95,216,.4);outline-offset:2px}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink);min-width:14rem;width:100%;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(29,95,216,.14)}
+.result-note{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+.result-note strong{color:var(--brand)}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.news-card{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.news-card .thumb{aspect-ratio:16/9;overflow:hidden;background:#eef3ff}
+.news-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.news-card:hover .thumb img{transform:scale(1.06)}
+.news-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.news-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--muted);margin-bottom:.6rem}
+.tag{background:var(--brand-soft);color:var(--brand-dark);font-weight:800;padding:.14rem .6rem;border-radius:6px;font-size:.74rem}
+.news-body h3{font-size:1.02rem;margin-bottom:.5rem}
+.news-body p{font-size:.9rem;color:var(--muted);margin:0 0 1rem}
+.news-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.4rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--muted);font-size:.82rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn:focus-visible{outline:3px solid rgba(29,95,216,.4);outline-offset:2px}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--teal);border-color:var(--teal);color:#fff}
+.empty-hint{
+  display:none;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);
+  border-radius:14px;padding:2rem 1rem;font-size:.95rem;
+}
+
+/* ---------- reviews ---------- */
+.reviews{background:linear-gradient(180deg,#eef4ff,#ffffff);border-block:1px solid var(--line)}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;
+  box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;
+}
+.review:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.review .quote{font-size:.95rem;color:#2b3448;margin:0 0 1rem}
+.review-user{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem}
+.avatar{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-soft),var(--teal-soft));
+  color:var(--brand-dark);font-weight:800;font-size:.95rem;
+}
+.review-user b{display:block;font-size:.92rem}
+.review-user span{font-size:.78rem;color:var(--muted)}
+.stars{color:#f0a020;font-size:.88rem;letter-spacing:2px;margin-bottom:.5rem}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item.open{border-color:#c9dafc;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1.05rem 1.2rem;background:none;border:0;cursor:pointer;text-align:left;
+  font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+}
+.faq-q:hover{background:#f7faff}
+.faq-q:focus-visible{outline:3px solid rgba(29,95,216,.4);outline-offset:-3px}
+.faq-q .plus{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;transition:transform .25s ease,background .25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.2rem 1.15rem;margin:0;color:var(--muted);font-size:.93rem}
+
+/* ---------- cta band ---------- */
+.cta-band{
+  margin-block:clamp(2.5rem,5vw,4rem);
+  background:linear-gradient(135deg,#0f3f9c,#1d5fd8 55%,#0ea5a4);
+  color:#fff;border-radius:22px;padding:clamp(2rem,4vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  box-shadow:0 24px 55px rgba(15,63,156,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem}
+.cta-band p{color:rgba(255,255,255,.86);margin:0 0 1.2rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.cta-band .side-note{font-size:.86rem;color:rgba(255,255,255,.78);border-left:1px solid rgba(255,255,255,.3);padding-left:1.2rem}
+.cta-band .side-note b{color:#fff}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0b1730;color:#b9c4da;padding-block:clamp(2.2rem,4vw,3.2rem) 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:#b9c4da;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-links{display:grid;gap:.55rem}
+.footer-brand p{font-size:.9rem;color:#93a1bd;max-width:34ch}
+.footer-brand .logo{color:#fff}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  font-size:.82rem;color:#8e9cba;
+}
+
+/* ---------- floating / toast / modal ---------- */
+.to-top{
+  position:fixed;right:clamp(.8rem,2vw,1.6rem);bottom:clamp(.8rem,2vw,1.6rem);
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;font-weight:800;
+  box-shadow:0 10px 26px rgba(29,95,216,.4);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,visibility .25s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:focus-visible{outline:3px solid rgba(29,95,216,.5);outline-offset:3px}
+
+.toast{
+  position:fixed;left:50%;bottom:clamp(1.2rem,4vw,2.4rem);transform:translate(-50%,20px);
+  background:#101828;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 14px 34px rgba(16,24,40,.35);
+  opacity:0;visibility:hidden;transition:all .28s ease;z-index:90;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(9,20,45,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:100;
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.modal-overlay.show{opacity:1;visibility:visible}
+.modal{
+  width:min(520px,100%);background:#fff;border-radius:18px;padding:1.6rem 1.5rem;
+  box-shadow:0 30px 70px rgba(9,20,45,.4);transform:translateY(14px);transition:transform .28s ease;
+}
+.modal-overlay.show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:.4rem}
+.modal p.hint{color:var(--muted);font-size:.9rem;margin-bottom:1rem}
+.modal textarea{
+  width:100%;min-height:120px;resize:vertical;font-family:inherit;font-size:.93rem;
+  padding:.8rem .9rem;border-radius:12px;border:1px solid var(--line);background:#fbfcff;color:var(--ink);
+}
+.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(29,95,216,.15)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal-feedback{font-size:.88rem;color:var(--teal);font-weight:700;margin-top:.6rem;display:none}
+.modal-feedback.show{display:block}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:1.2rem}
+  .cta-band{grid-template-columns:1fr}
+  .cta-band .side-note{border-left:0;border-top:1px solid rgba(255,255,255,.3);padding-left:0;padding-top:1rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-toggle{display:grid;place-items:center}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:.5rem;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:0 1.25rem;max-height:0;overflow:hidden;
+    transition:max-height .32s ease,padding .32s ease;
+  }
+  .main-nav.open{max-height:70vh;padding:1rem 1.25rem 1.25rem;overflow:auto}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav ul a{display:block;padding:.7rem .25rem;border-bottom:1px solid var(--line);border-radius:0}
+  .nav-cta{margin-top:.6rem;width:100%}
+  .header-inner{position:relative}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;width:100%}
+}
+@media (max-width:768px){
+  .feature-grid,.news-grid,.review-grid,.edition-grid{grid-template-columns:1fr}
+  .hero-stats{gap:.9rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .section-pad{padding-block:2.6rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .btn{padding:.65rem 1.1rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.example.com/#website",
+      "name":"免费91版",
+      "url":"https://www.example.com/",
+      "description":"免费91版是一款轻量高效的智能效率工具，支持多端同步、本地加密备份与离线任务。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"免费91版",
+      "applicationCategory":"UtilitiesApplication",
+      "operatingSystem":"Windows, macOS, Android, iOS",
+      "description":"免费91版提供极速安装、多端数据同步、本地加密与离线可用模式，永久免费使用。",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},
+      "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"12680"}
+    },
+    {
+      "@type":"Organization",
+      "name":"免费91版官方团队",
+      "url":"https://www.example.com/",
+      "contactPoint":{"@type":"ContactPoint","contactType":"客户支持","email":"support@example.com","availableLanguage":"zh-CN"}
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">91</span>免费91版
+    </a>
+    <button class="nav-toggle" type="button" aria-label="展开或收起导航菜单" aria-controls="mainnav" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#editions">版本对比</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#reviews">用户评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="#editions">立即下载</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">2026 全新版本 · 核心功能永久免费</p>
+        <h1>免费91版：一站式智能效率工具平台</h1>
+        <p class="lead">免费91版把文件处理、设备互传、任务提醒与加密备份装进同一个轻量客户端。安装包仅 38MB，不登录也能完成八成日常操作，学生、自由职业者与小型团队都能零成本开始。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#editions">获取免费91版</a>
+          <a class="btn btn-ghost" href="#features">了解全部功能</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>1,200万+</b><span>累计下载次数</span></li>
+          <li><b>38MB</b><span>安装包体积</span></li>
+          <li><b>0.3秒</b><span>冷启动响应</span></li>
+          <li><b>4.8分</b><span>应用商店评分</span></li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/free91ui/900/620" width="900" height="620" alt="免费91版在桌面端与移动端同步展示的任务归档界面" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section-pad" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">核心功能</span>
+        <h2>六个模块，覆盖日常数字整理的全流程</h2>
+        <p>面向真实使用场景设计的轻量工具集合：早上开机到晚上归档，每一步都不需要额外跳转，也不需要为高级功能额外付费。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>一键极速安装</h3>
+          <p>提供标准与精简两种安装模式，精简模式只保留核心组件，机械硬盘设备也能在 40 秒内完成部署，卸载后不留注册表残留。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🪶</div>
+          <h3>轻量运行内核</h3>
+          <p>常驻内存约 90MB，空闲时自动释放缓存，连续运行 12 小时仍保持平稳响应，五年前的老款笔记本同样流畅。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔄</div>
+          <h3>多端数据同步</h3>
+          <p>同一账号下，手机、平板与桌面端可在 3 秒内完成剪贴板、待办清单与收藏夹同步，断网恢复后自动合并差异。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔐</div>
+          <h3>本地隐私加密</h3>
+          <p>备份文件采用 AES-256 本地加密，密钥只保存在用户自己的设备里，免费91版不会把原始内容上传到服务器。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧩</div>
+          <h3>智能任务编排</h3>
+          <p>把重复操作组合成一条流程，例如“截图—压缩—重命名—归档”，设置一次即可反复执行，适合素材整理与报表生成。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📶</div>
+          <h3>离线可用模式</h3>
+          <p>无网络环境下仍可打开文档、查看收藏与执行本地任务，重新联网后自动补齐同步队列，出差路上也不会中断工作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="editions section-pad" id="editions">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">版本对比</span>
+        <h2>免费91版永久免费，升级与否由你决定</h2>
+        <p>基础功能不设试用期限，也没有隐藏的弹窗收费。只有在需要更大索引空间或多人协作时，才考虑增强版与团队版。</p>
+      </div>
+      <div class="edition-grid">
+        <article class="edition featured">
+          <h3>免费91版</h3>
+          <p class="price">￥0 <small>永久免费</small></p>
+          <p style="color:var(--muted);font-size:.92rem;margin:0">适合个人日常整理与轻度办公，安装后即可使用全部核心模块。</p>
+          <ul>
+            <li>六大核心功能全部开放</li>
+            <li>单设备账号 + 3 秒跨端同步</li>
+            <li>5GB 本地索引空间</li>
+            <li>离线模式与本地加密备份</li>
+            <li>社区答疑与版本更新推送</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary btn-sm" href="#submit">获取安装包</a>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏本版本</button>
+          </div>
+        </article>
+        <article class="edition">
+          <h3>增强版</h3>
+          <p class="price">￥29 <small>/ 每月</small></p>
+          <p style="color:var(--muted);font-size:.92rem;margin:0">面向内容创作者与重度整理用户，提供更大容量与批量处理能力。</p>
+          <ul>
+            <li>无限本地索引空间</li>
+            <li>批量任务编排与定时执行</li>
+            <li>200GB 加密云备份</li>
+            <li>历史版本回溯 90 天</li>
+            <li>工作日 4 小时优先工单</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-line btn-sm" href="#submit">了解升级方案</a>
+          </div>
+        </article>
+        <article class="edition">
+          <h3>团队版</h3>
+          <p class="price">￥99 <small>/ 每月起</small></p>
+          <p style="color:var(--muted);font-size:.92rem;margin:0">适合 5 人以上小组共享任务库，统一权限与审计留痕。</p>
+          <ul>
+            <li>共享任务库与素材池</li>
+            <li>成员权限分组管理</li>
+            <li>操作审计日志导出</li>
+            <li>专属客服与部署指导</li>
+            <li>按成员数量弹性扩容</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-line btn-sm" href="#submit">联系顾问</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">最新动态</span>
+        <h2>版本更新、上手教程与实测记录</h2>
+        <p>这里汇总免费91版的迭代说明与使用技巧，可按标签筛选，也可以直接搜索关键词定位你需要的内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="按内容标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="更新" aria-pressed="false">更新</button>
+          <button class="chip" type="button" data-tag="教程" aria-pressed="false">教程</button>
+          <button class="chip" type="button" data-tag="评测" aria-pressed="false">评测</button>
+          <button class="chip" type="button" data-tag="公告" aria-pressed="false">公告</button>
+        </div>
+        <div class="search-box">
+          <label for="newsSearch" class="sr-only" style="position:absolute;left:-9999px">搜索动态内容</label>
+          <input id="newsSearch" type="search" placeholder="搜索标题或关键词，如“备份”" autocomplete="off">
+        </div>
+      </div>
+
+      <p class="result-note">当前显示 <strong id="resultCount">6</strong> 条内容</p>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-tag="更新">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/update521/640/360" width="640" height="360" alt="免费91版 5.2.1 版本更新说明配图" loading="lazy">
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">更新</span><time datetime="2026-12-18">2026-12-18</time></div>
+            <h3>免费91版 5.2.1 发布：新增批量重命名与备份校验</h3>
+            <p>本次更新重写了归档引擎，批量重命名支持正则替换，备份完成后会生成校验摘要，方便核对文件完整性。</p>
+            <div class="news-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="教程">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tutorial91/640/360" width="640" height="360" alt="用免费91版搭建个人资料归档流程的步骤示意图" loading="lazy">
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">教程</span><time datetime="2026-12-10">2026-12-10</time></div>
+            <h3>三分钟上手：搭一套个人资料归档流程</h3>
+            <p>从设定监听文件夹、命名规则到自动压缩，只需三个步骤。文中附带可直接导入的流程模板，适合新手照做。</p>
+            <div class="news-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="评测">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/review91/640/360" width="640" height="360" alt="免费91版在旧款笔记本上的内存与响应速度实测画面" loading="lazy">
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">评测</span><time datetime="2026-12-02">2026-12-02</time></div>
+            <h3>实测对比：旧款笔记本上的资源占用表现</h3>
+            <p>在 8GB 内存、机械硬盘的测试机上，常驻内存稳定在 88MB 至 95MB，同步 200 个文件耗时 34 秒，表现优于同类工具。</p>
+            <div class="news-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="公告">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/notice91/640/360" width="640" height="360" alt="关于识别官方免费91版下载渠道的公告配图" loading="lazy">
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">公告</span><time datetime="2026-11-26">2026-11-26</time></div>
+            <h3>关于部分第三方站点冒用名义的说明</h3>
+            <p>近期发现有站点分发带附加插件的安装包。请通过本页给出的官方入口获取，安装后可核对数字签名与版本号。</p>
+            <div class="news-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">152</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="更新">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/clipboard91/640/360" width="640" height="360" alt="免费91版新增的跨设备剪贴板历史回溯面板截图" loading="lazy">
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">更新</span><time datetime="2026-11-15">2026-11-15</time></div>
+            <h3>跨设备剪贴板加入历史回溯功能</h3>
+            <p>最多保留 200 条最近记录，支持按来源设备筛选，敏感内容可设置自动清除时间，方便在手机与电脑之间来回切换。</p>
+            <div class="news-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">88</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="评测">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/survey91/640/360" width="640" height="360" alt="用户调研报告中的免费91版使用场景分布图表" loading="lazy">
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span class="tag">评测</span><time datetime="2026-11-06">2026-11-06</time></div>
+            <h3>用户调研：八成受访者把它当作主力归档工具</h3>
+            <p>覆盖 3,200 名用户的问卷显示，文档归档、素材整理与跨端传文件是三大高频场景，平均每人每天使用 4.7 次。</p>
+            <div class="news-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">63</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有匹配的内容，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <section class="reviews section-pad" id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">用户评价</span>
+        <h2>来自真实使用场景的反馈</h2>
+        <p>以下评价来自社区问卷与工单回访，集中反映了效率、稳定性与上手难度三方面的体验。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars" aria-label="评分 5 分（满分 5 分）">★★★★★</div>
+          <p class="quote">“做自媒体的素材管理一直很乱，用免费91版编排好流程之后，截图、压缩、归档一键完成，每天至少省下二十分钟。”</p>
+          <div class="review-user">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><b>林晓舟</b><span>内容创作者 · 使用 8 个月</span></div>
+          </div>
+          <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">214</span></button>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分 5 分（满分 5 分）">★★★★★</div>
+          <p class="quote">“最看重的是离线模式，出差在高铁上照样能翻收藏和整理文档，回到酒店连上网就自己同步了，没丢过一次。”</p>
+          <div class="review-user">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><b>周敬川</b><span>销售经理 · 使用 1 年 2 个月</span></div>
+          </div>
+          <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">176</span></button>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分 4 分（满分 5 分）">★★★★☆</div>
+          <p class="quote">“小组五个人共享任务库，权限分得清楚，审计记录导出来给主管看也方便。希望后续能加个批量导入的入口。”</p>
+          <div class="review-user">
+            <div class="avatar" aria-hidden="true">苏</div>
+            <div><b>苏明睿</b><span>项目助理 · 使用 5 个月</span></div>
+          </div>
+          <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">97</span></button>
+        </article>
+      </div>
+
+      <div class="cta-band">
+        <div>
+          <h2>现在就开始使用免费91版</h2>
+          <p>支持 Windows、macOS、Android 与 iOS，安装后无需登录即可体验核心功能，升级到完整账号体系也只需一步。</p>
+          <div class="cta-actions">
+            <a class="btn btn-ghost" href="#submit">获取官方安装包</a>
+            <button class="btn btn-line" type="button" id="copyLinkBtn">复制本页链接</button>
+          </div>
+        </div>
+        <p class="side-note"><b>安装提示：</b>下载完成后请核对安装包数字签名与版本号；如需迁移旧数据，可在设置中使用“导入配置”功能，全程本地完成。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>下载与使用前的五个疑问</h2>
+        <p>如果下面的内容没有解决你的问题，可以通过页面底部的入口提交需求，我们会在一个工作日内回复。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费91版和增强版的核心区别是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>六个核心功能在免费91版中全部开放，区别主要集中在容量与协作：增强版提供无限本地索引、批量定时任务与云端备份，团队版额外提供共享任务库与权限分组。个人日常使用，免费91版已经足够。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">必须注册账号才能使用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。免费91版支持完全本地使用，文档处理、归档流程与离线查看都不依赖账号。只有在启用跨设备同步时，才需要绑定一个邮箱账号，同步内容采用端到端加密传输。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">安装过程会捆绑其他软件吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。安装向导只包含必要组件，标准模式与精简模式均不携带第三方推广程序，也不会修改浏览器主页。安装完成后可以在设置中查看组件清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">支持哪些操作系统与设备？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>桌面端支持 Windows 10 及以上与 macOS 12 及以上，移动端支持 Android 9 及以上与 iOS 14 及以上。旧设备建议选择精简安装模式，占用空间可再减少约三成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何确认下载到的是官方版本？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通过本页入口获取的安装包均带官方数字签名，属性面板中可查看签发者与版本号。如遇名称相似但来源不明的站点，建议停止安装并通过底部入口向我们反馈，我们会及时核查处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">91</span>免费91版</a>
+        <p style="margin-top:.9rem">免费91版官方站点，提供轻量效率工具的下载、教程与版本说明。核心功能永久免费，数据默认保存在本地。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul class="footer-links">
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#editions">版本对比</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用支持</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#submit" id="footerSubmit">提交需求</a></li>
+          <li><a href="#news">更新日志</a></li>
+          <li><a href="#top">下载入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul class="footer-links">
+          <li>邮箱：support@example.com</li>
+          <li>工作日 9:00–18:00</li>
+          <li>反馈响应：1 个工作日内</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费91版 官方站点 · 保留所有权利</span>
+      <span>关键词：免费91版 · 免费软件 · 效率工具 · 多端同步</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交你的需求</h3>
+    <p class="hint">写下你希望免费91版补充的功能或遇到的具体问题，我们会整理后纳入版本计划。</p>
+    <textarea id="feedbackText" placeholder="例如：希望增加文件夹规则的批量导入功能……"></textarea>
+    <p class="modal-feedback" id="modalFeedback">已收到你的反馈，感谢参与，我们会在一个工作日内回复。</p>
+    <div class="modal-actions">
+      <button class="btn btn-line btn-sm" type="button" id="modalClose">稍后再说</button>
+      <button class="btn btn-primary btn-sm" type="button" id="modalSubmit">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainnav');
+  if (navToggle && nav) {
+    navToggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.textContent = '☰';
+      });
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- 动态列表：标签筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('newsSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var countEl = document.getElementById('resultCount');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = 'all';
+
+  function applyFilter() {
+    var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tag = card.getAttribute('data-tag') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var okTag = activeTag === 'all' || tag === activeTag;
+      var okQuery = !q || text.indexOf(q) !== -1;
+      var show = okTag && okQuery;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (countEl) countEl.textContent = String(visible);
+    if (emptyHint) emptyHint.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      activeTag = chip.getAttribute('data-tag') || 'all';
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+    });
+  }
+  applyFilter();
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    var num = btn.querySelector('.num');
+    var base = num ? parseInt(num.textContent, 10) || 0 : 0;
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (num) num.textContent = String(on ? base + 1 : base);
+    });
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在个人面板查看' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏本版本' : '☆ 收藏本版本';
+      showToast(on ? '已收藏免费91版，方便下次直接获取' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          showToast('页面链接已复制到剪贴板');
+        }).catch(function () {
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('页面链接已复制到剪贴板');
+        } catch (err) {
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+      }
+    });
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if (!q || !a) return;
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+      if (open) {
+        document.querySelectorAll('.faq-item').forEach(function (other) {
+          if (other !== item && other.classList.contains('open')) {
+            other.classList.remove('open');
+            var oq = other.querySelector('.faq-q');
+            var oa = other.querySelector('.faq-a');
+            if (oq) oq.setAttribute('aria-expanded', 'false');
+            if (oa) oa.style.maxHeight = '0px';
+          }
+        });
+      }
+    });
+  });
+
+  /* ---------- 提交需求弹窗 ---------- */
+  var overlay = document.getElementById('modalOverlay');
+  var modalFeedback = document.getElementById('modalFeedback');
+  var feedbackText = document.getElementById('feedbackText');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal() {
+    if (!overlay) return;
+    overlay.classList.add('show');
+    if (modalFeedback) modalFeedback.classList.remove('show');
+    if (feedbackText) setTimeout(function () { feedbackText.focus(); }, 200);
+  }
+  function closeModal() {
+    if (!overlay) return;
+    overlay.classList.remove('show');
+  }
+
+  document.querySelectorAll('a[href="#submit"]').forEach(function (trigger) {
+    trigger.addEventListener('click', function (e) {
+      e.preventDefault();
+      openModal();
+    });
+  });
+
+  if (modalClose) modalClose.addEventListener('click', closeModal);
+  if (overlay) {
+    overlay.addEventListener('click', function (e) {
+      if (e.target === overlay) closeModal();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && overlay && overlay.classList.contains('show')) closeModal();
+  });
+
+  if (modalSubmit) {
+    modalSubmit.addEventListener('click', function () {
+      var val = feedbackText ? feedbackText.value.trim() : '';
+      if (val.length < 5) {
+        if (modalFeedback) {
+          modalFeedback.textContent = '请至少填写 5 个字，方便我们理解你的需求。';
+          modalFeedback.style.color = '#c2410c';
+          modalFeedback.classList.add('show');
+        }
+        return;
+      }
+      if (modalFeedback) {
+        modalFeedback.textContent = '已收到你的反馈，感谢参与，我们会在一个工作日内回复。';
+        modalFeedback.style.color = '#0ea5a4';
+        modalFeedback.classList.add('show');
+      }
+      if (feedbackText) feedbackText.value = '';
+      showToast('需求已提交');
+      setTimeout(closeModal, 1400);
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll() {
+    if (!toTop) return;
+    if (window.scrollY > 420) {
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  if (toTop) {
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+</body>
+</html>
